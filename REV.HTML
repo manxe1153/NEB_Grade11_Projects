@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #264d7d;
+      margin: 0;
+      padding: 30px;
+    }
+    .form-box {
+      max-width: 500px;
+      margin: 20px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px #00000018;
+    }
+    h2 { text-align: center; color: #1d2939; }
+    label { display: block; margin: 14px 0 6px; }
+    input[type="text"], select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    .choice { display: inline-block; margin-right: 14px; }
+    button {
+      width: 100%;
+      margin-top: 22px;
+      padding: 12px;
+      border: none;
+      border-radius: 7px;
+      background: #2563eb;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Student Registration Form</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="roll">Roll Number</label>
+      <input type="text" id="roll" name="roll" required>
+
+      <label>Gender</label>
+      <span class="choice"><input type="radio" name="gender" value="Male"> Male</span>
+      <span class="choice"><input type="radio" name="gender" value="Female"> Female</span>
+      <span class="choice"><input type="radio" name="gender" value="Other"> Other</span>
+
+      <label>Favorite Subjects</label>
+      <span class="choice"><input type="checkbox" name="subject" value="Computer"> Computer</span>
+      <span class="choice"><input type="checkbox" name="subject" value="Math"> Mathematics</span>
+      <span class="choice"><input type="checkbox" name="subject" value="Science"> Science</span>
+
+      <label for="faculty">Faculty</label>
+      <select id="faculty" name="faculty">
+        <option value="Science">Science</option>
+        <option value="Management">Management</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
